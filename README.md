@@ -1,4 +1,4 @@
-## Hallo, ich bin Seyfullah – Gründer von Ordavo Digital 👋
+## Hallo, ich bin Ahmet Seyfullah – Gründer von Ordavo Digital 👋
 
 Ich entwickle **individuelle Business-Software für kleine und mittlere Unternehmen** in und um München: CRM- und ERP-Lösungen, Schnittstellen zwischen bestehenden Systemen und E-Rechnung nach XRechnung und ZUGFeRD.
 
